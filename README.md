@@ -71,8 +71,6 @@ src="https://github-readme-stats.vercel.app/api?username=thalitadv&show_icons=tr
 </p>
 
 
-<img src="https://raw.githubusercontent.com/thalitadv/thalitadv/output/snake.svg" alt="Snake animation" />
-
 ###
 
 
